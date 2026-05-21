@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "uri": "/repo-card",
+      "name": "GitHub Repo Card",
+      "description": "Displays live stats for a public GitHub repository",
+      "examples": [
+        {
+          "name": "NitroStack",
+          "description": "The NitroStack framework repo",
+          "data": {
+            "full_name": "nitrocloudofficial/nitrostack",
+            "description": "The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.",
+            "stars": 119,
+            "forks": 8,
+            "open_issues": 3,
+            "language": "TypeScript",
+            "owner_avatar": "https://avatars.githubusercontent.com/u/0",
+            "url": "https://github.com/nitrocloudofficial/nitrostack",
+            "updated_at": "2026-05-21T00:00:00Z"
+          }
+        }
+      ],
+      "tags": ["github", "repo", "card"]
+    }
+  ],
+  "generatedAt": "2026-05-21T00:00:00.000Z"
+}

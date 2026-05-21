@@ -1,0 +1,9 @@
+node_modules/
+dist/
+uploads/
+.env
+
+# widget build artifacts
+src/widgets/node_modules/
+src/widgets/out/
+src/widgets/.next/
